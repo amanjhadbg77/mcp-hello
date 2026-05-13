@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "hello-world": {
+      "command": "c:\\Users\\amanj\\cursor\\mcp-server\\.venv\\Scripts\\python.exe",
+      "args": [
+        "c:\\Users\\amanj\\cursor\\mcp-server\\server.py"
+      ]
+    }
+  }
