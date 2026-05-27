@@ -1,9 +1,16 @@
 {
   "mcpServers": {
     "hello-world": {
-      "command": "c:\\Users\\amanj\\cursor\\mcp-server\\.venv\\Scripts\\python.exe",
+      "command": "c:\\Users\\amanj\\cursor\\mcp-server-hello\\.venv\\Scripts\\python.exe",
       "args": [
-        "c:\\Users\\amanj\\cursor\\mcp-server\\server.py"
+        "c:\\Users\\amanj\\cursor\\mcp-server-hello\\server.py"
+      ]
+    },
+    "weather": {
+      "command": "c:\\Users\\amanj\\cursor\\mcp-server-hello\\.venv\\Scripts\\python.exe",
+      "args": [
+        "c:\\Users\\amanj\\cursor\\mcp-server-hello\\weather_server.py"
       ]
     }
   }
+}
